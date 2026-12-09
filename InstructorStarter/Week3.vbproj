@@ -117,5 +117,8 @@
     <None Include="App.config" />
     <None Include="Week3_Prototype\README.md" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include=".gitignore" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>

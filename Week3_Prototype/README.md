@@ -4,13 +4,13 @@ A C# Windows Forms prototype targeting `net11.0-windows`. The task is to add nam
 
 ## Audit of the instructor-provided app
 
-The supplied `Week3.vbproj` opens a blank 800 × 450 form. `Form1.vb` has no behavior, and `Form1.Designer.vb` only sets the default window size and title.
+The instructor starter, archived in `InstructorStarter\`, opens a blank 800 × 450 form. `InstructorStarter\Form1.vb` has no behavior, and `InstructorStarter\Form1.Designer.vb` only sets the default window size and title.
 
 | # | Location | Heuristic | User impact | Suggested fix |
 |---|---|---|---|---|
-| 1 | `Form1.Designer.vb`, `InitializeComponent`: generic `Form1` caption; no task heading or instructions | Recognition rather than recall; match between system and real world | Users cannot tell the app's purpose or what to do next | Give the window a task-oriented title and show a heading plus concise instructions. |
-| 2 | `Form1.Designer.vb`, `InitializeComponent`: no input, list, or action controls | Consistency and standards; recognition | There is no discoverable path to complete the expected task | Provide a labeled name field, visible queue, and clearly named add/remove actions. |
-| 3 | `Form1.vb` and `Form1.Designer.vb`: no status, validation, or recovery behavior | Visibility of system status; error prevention and recovery | Users receive no success/error feedback and cannot recover from invalid input or an accidental deletion | Validate before changing the queue, display persistent status feedback, handle missing selection, and confirm destructive actions. |
+| 1 | `InstructorStarter\Form1.Designer.vb`, `InitializeComponent`: generic `Form1` caption; no task heading or instructions | Recognition rather than recall; match between system and real world | Users cannot tell the app's purpose or what to do next | Give the window a task-oriented title and show a heading plus concise instructions. |
+| 2 | `InstructorStarter\Form1.Designer.vb`, `InitializeComponent`: no input, list, or action controls | Consistency and standards; recognition | There is no discoverable path to complete the expected task | Provide a labeled name field, visible queue, and clearly named add/remove actions. |
+| 3 | `InstructorStarter\Form1.vb` and `InstructorStarter\Form1.Designer.vb`: no status, validation, or recovery behavior | Visibility of system status; error prevention and recovery | Users receive no success/error feedback and cannot recover from invalid input or an accidental deletion | Validate before changing the queue, display persistent status feedback, handle missing selection, and confirm destructive actions. |
 
 ## Wireframe and behavior
 
